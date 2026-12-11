@@ -15,7 +15,6 @@ A C++ console application that organizes students into practical-exam batches ac
 - Takes each student's roll number and name.
 - Checks that roll numbers are positive and do not contain duplicates.
 - Takes the capacity of each practical batch.
-- Sorts students by roll number using **Bubble Sort**.
 - Allocates students to batches in ascending roll-number order.
 - Displays each batch's lab number, scheduled time, capacity, and student list.
 - Reports students who could not be allocated because all batches were full.
